@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dipti Joshi · Writing &amp; Talks</title>
-<meta name="claude:search" content="A personal portfolio page for a product manager listing articles, benchmarks, white papers, conference talks, webinars and research papers, plus a grid of logos of companies the author has worked with. Each item links to the original with its outlet and a one-line summary. Styled as a single centred paper card on a warm grey ground, with a serif name and monospace text, like a minimal personal homepage.">
+<meta name="claude:search" content="A personal portfolio page for a product manager listing articles, benchmarks, white papers, conference talks, webinars and research papers, plus a grid of logos of companies the author has worked with. Each item links to the original with its outlet and a one-line summary. Styled as an open page on a warm off-white ground, with a serif name and monospace text, like a minimal personal homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
    PICTURE the name itself, large in Fraunces with a cobalt full stop
    COLOUR warm grey desk #edece6, paper #f5f5f0, ink #1c1c1e, cobalt #0000cd for labels and links
    TYPE Fraunces display + JetBrains Mono text
-   LAYOUT 760px card, 64px inner gutters; sections divided by fine rules; rows with title left, outlet right */
+   LAYOUT open page up to 1120px wide, 64px gutters; sections divided by fine rules; rows with title left, outlet right */
 :root{color-scheme:light dark;
 --desk:light-dark(#edece6,#121211);--paper:light-dark(#f5f5f0,#1b1b19);--ink:light-dark(#1c1c1e,#ecebe5);
 --soft:light-dark(rgba(28,28,30,.62),rgba(236,235,229,.66));--faint:light-dark(rgba(28,28,30,.45),rgba(236,235,229,.48));
@@ -22,16 +22,16 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--desk);color:var(--ink);font:16px/1.5 "JetBrains Mono",ui-monospace,monospace;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "JetBrains Mono",ui-monospace,monospace;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--desk) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.top .in{max-width:760px;margin:0 auto;padding:0 64px;height:50px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.top .in{max-width:1120px;margin:0 auto;padding:0 64px;height:50px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font:500 24px/1 Fraunces,serif;letter-spacing:-.01em;display:inline-flex;align-items:center;min-height:44px}
 .dot{color:var(--blue)}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{font-size:13px;font-weight:500;padding:12px 8px;white-space:nowrap}
 nav a:hover,nav a:focus-visible{color:var(--blue);outline:none}
-main{max-width:760px;margin:0 auto;background:var(--paper);padding:112px 64px 40px;display:flex;flex-direction:column;gap:40px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 16px 48px rgba(0,0,0,.08);min-height:100vh}
+main{max-width:1120px;margin:0 auto;padding:112px 64px 40px;display:flex;flex-direction:column;gap:40px}
 h1{font:500 clamp(46px,9vw,72px)/.95 Fraunces,serif;letter-spacing:-.025em;margin:0 0 28px;color:var(--ink)}
 .tag{font-size:13px;line-height:1.4;color:var(--soft);margin:0 0 24px;letter-spacing:.005em}
 .bio{font-size:16px;font-weight:500;line-height:1.6;margin:0 0 24px}
@@ -56,8 +56,7 @@ ol.rows{list-style:none;margin:0;padding:0}
 .contact p{margin:0;font-size:14px}
 .contact a{border-bottom:1px solid var(--faint)}
 .contact a:hover{color:var(--blue);border-color:var(--blue)}
-footer{max-width:760px;margin:0 auto;padding:20px 64px 40px;font-size:12px;color:var(--faint)}
-@media(max-width:760px){main{box-shadow:none}}
+footer{max-width:1120px;margin:0 auto;padding:20px 64px 40px;font-size:12px;color:var(--faint)}
 @media(max-width:600px){.top .in,main,footer{padding-left:20px;padding-right:20px}main{padding-top:56px;gap:32px}nav a{padding:12px 6px;font-size:12px}.row a{flex-direction:column;gap:6px}.row .m{max-width:none;text-align:left;padding-top:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .wl{font:400 10px/1.5 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.18em;color:var(--faint);margin:0 0 18px}
@@ -67,6 +66,7 @@ footer{max-width:760px;margin:0 auto;padding:20px 64px 40px;font-size:12px;color
 .lg{height:22px;width:auto;max-width:100%;fill:var(--ink);display:block}
 .wm{font:600 18px/22px Fraunces,serif;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
 .nm{font-size:11px;color:var(--soft);line-height:1.3}
+@media(min-width:900px){.logos{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:420px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.logos li{transition:none}}
 </style>
